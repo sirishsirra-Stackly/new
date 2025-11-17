@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Theme Toggle -->
+    <div class="theme-toggle" id="themeToggle">🌙</div>
+
+    <!-- Navigation -->
+    <nav class="nav">
+        <h2 class="logo">MyPortfolio</h2>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#resume">Resume</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <header>
+        <div class="hero reveal">
+            <h1>Hi, I'm <span class="highlight">Web Developer</span></h1>
+            <p>My first personal portfolio with a blend of minimalism and vibrant color accents.</p>
+            <a href="#projects" class="btn">Explore Work</a>
+        </div>
+    </header>
+
+    <!-- ABOUT -->
+    <section id="about" class="section reveal">
+        <h2 class="section-title">About Me</h2>
+        <p class="section-desc">
+            I'm a web developer who loves building clean and creative digital experiences.
+            I enjoy modern UI design, animations, responsive layouts, and improving user experience.
+        </p>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section reveal">
+        <h2 class="section-title">Projects</h2>
+
+        <div class="project-grid">
+            <div class="project-card hover-raise">
+                <h3>Portfolio Website</h3>
+                <p>A modern responsive portfolio with animations and theme switcher.</p>
+            </div>
+
+            <div class="project-card hover-raise">
+                <h3>SmartTask – To-Do App</h3>
+                <p>A minimalist task organizer with priority system and LocalStorage.</p>
+            </div>
+
+            <div class="project-card hover-raise">
+                <h3>WeatherNow App</h3>
+                <p>A colorful weather dashboard using real-time API data.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- RESUME DOWNLOAD -->
+    <section id="resume" class="section reveal">
+        <h2 class="section-title">Resume</h2>
+        <p class="section-desc">Download my resume below.</p>
+
+        <a href="resume.pdf" download class="resume-btn">⬇ Download Resume</a>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section reveal">
+        <h2 class="section-title">Contact</h2>
+        <p class="section-desc">Let's work together — feel free to reach out.</p>
+        <div class="contact-box">
+            <p>Email: <strong>example@email.com</strong></p>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
